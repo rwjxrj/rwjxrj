@@ -52,6 +52,20 @@
 
 ---
 
+### 🌟 开源贡献
+
+<!-- CONTRIB:START -->
+> 我被合并进他人仓库的 PR(自动统计,每日更新):
+
+| 项目 | 已合并 PR |
+| :-- | :-- |
+| [magpie-community/plugins](https://github.com/magpie-community/plugins) | 1([#1538](https://github.com/magpie-community/plugins/pull/1538)) |
+| [oil-oil/vibe-hub-skill](https://github.com/oil-oil/vibe-hub-skill) | 1([#3](https://github.com/oil-oil/vibe-hub-skill/pull/3)) |
+| [tickernelz/opencode-mem](https://github.com/tickernelz/opencode-mem) | 1([#515](https://github.com/tickernelz/opencode-mem/pull/515)) |
+<!-- CONTRIB:END -->
+
+---
+
 ### 📊 GitHub 数据
 
 <div align="center">
