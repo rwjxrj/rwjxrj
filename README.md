@@ -56,8 +56,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rwjxrj&show_icons=true&theme=radical&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rwjxrj&layout=compact&theme=radical&hide_border=true" width="48%" />
+[![Followers](https://img.shields.io/github/followers/rwjxrj?style=for-the-badge&logo=github&color=blue)](https://github.com/rwjxrj?tab=followers)
+[![Public Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&color=green&label=Public%20Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Frwjxrj)](https://github.com/rwjxrj?tab=repositories)
+[![Flagship Stars](https://img.shields.io/github/stars/rwjxrj/opencode-prompt-optimization?style=for-the-badge&logo=github&color=yellow&label=Stars)](https://github.com/rwjxrj/opencode-prompt-optimization)
 
 </div>
 
