@@ -11,9 +11,9 @@
 <!-- 横幅图位置(见设计方案),建议尺寸 1280x320px -->
 <!-- <img src="https://raw.githubusercontent.com/rwjxrj/rwjxrj/main/banner.png" width="100%" /> -->
 
-# 你好,我是 [你的名字] 👋
+# 你好,我是 rwjxrj 👋
 
-### [一句话定位,例如:专注 AI 开发者工具与效率插件]
+### AI 热爱者
 
 [![Profile Views](https://komarev.com/ghpvc/?username=rwjxrj&color=blueviolet&style=flat-square)](https://github.com/rwjxrj)
 [![GitHub followers](https://img.shields.io/github/followers/rwjxrj?style=flat-square&color=blue)](https://github.com/rwjxrj?tab=followers)
@@ -24,10 +24,10 @@
 
 ### 🚀 关于我
 
-- 🔭 目前在做: **opencode-prompt-optimization** —— 一个 OpenCode Desktop 插件,一键把粗糙的提示词整理成结构化、可验证的 Prompt
-- 🌱 正在学习: [填写你最近在学的技术/方向]
-- 💬 欢迎交流: [AI 工具链 / 开发者体验 / 你感兴趣的话题]
-- 📫 联系方式: [你的邮箱或社交链接]
+- 🔭 目前在做: 给 OpenCode / AI 开发者生态写些开源小插件,方便大家日常使用,也在摸索更多方向
+- 🌱 正在学习: AI Agent 与开发者工具
+- 💬 欢迎交流: AI 工具链 / 开发者体验
+- 📫 联系方式: rwjxrj@gmail.com
 
 ---
 
@@ -46,18 +46,9 @@
 
 ### 📌 精选项目
 
-<div align="center">
-
-<a href="https://github.com/rwjxrj/opencode-prompt-optimization">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rwjxrj&repo=opencode-prompt-optimization&theme=radical" />
-</a>
-
-<!-- 第二个置顶项目,把 repo 名换成你的 Python 仓库名 -->
-<a href="https://github.com/rwjxrj/你的Python仓库名">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rwjxrj&repo=你的Python仓库名&theme=radical" />
-</a>
-
-</div>
+- **[opencode-prompt-optimization](https://github.com/rwjxrj/opencode-prompt-optimization)** — OpenCode Desktop 的一键提示词优化插件:把粗糙的提示词整理成结构化、可验证的 Prompt,@提及保留,模型自主可控。
+- **[ProjectStart](https://github.com/rwjxrj/ProjectStart)** — Windows 上的 Rust/egui 桌面项目(zellij 会话管理)。
+- **[opencode-update-steps](https://github.com/rwjxrj/opencode-update-steps)** — OpenCode V2 插件:TUI/GUI 任务步骤清单与自动勾选。
 
 ---
 
@@ -72,7 +63,7 @@
 
 ---
 
-### 🐍 贡献动画(可选,很吸睛)
+### 🐍 贡献动画(可选)
 
 <!--
 1. Fork https://github.com/Platane/snk 里的 Action 配置
@@ -86,6 +77,6 @@
 
 <div align="center">
 
-⭐️ 来自 [rwjxrj](https://github.com/rwjxrj) —— 如果你喜欢我的项目,欢迎 Star 支持!
+⭐️ 来自 [rwjxrj](https://github.com/rwjxrj),觉得有用的话欢迎 Star。
 
 </div>
