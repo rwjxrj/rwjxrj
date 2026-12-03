@@ -46,7 +46,7 @@
 
 ### 📌 精选项目
 
-- **[opencode-prompt-optimization](https://github.com/rwjxrj/opencode-prompt-optimization)** — OpenCode Desktop 的一键提示词优化插件:把粗糙的提示词整理成结构化、可验证的 Prompt,@提及保留,模型自主可控。
+- **[opencode-prompt-optimization](https://github.com/rwjxrj/opencode-prompt-optimization)** — OpenCode Desktop 的一键提示词优化插件:把粗糙的提示词整理成结构化、可验证的 Prompt,@提及保留,模型自主可控。 [![下载/月](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.npmjs.org%2Fdownloads%2Fpoint%2Flast-month%2Fopencode-prompt-optimization&query=downloads&label=%E4%B8%8B%E8%BD%BD%2F%E6%9C%88&color=cb3837&logo=npm&style=flat-square)](https://www.npmjs.com/package/opencode-prompt-optimization)
 - **[ProjectStart](https://github.com/rwjxrj/ProjectStart)** — Windows 上的 Rust/egui 桌面项目(zellij 会话管理)。
 - **[opencode-update-steps](https://github.com/rwjxrj/opencode-update-steps)** — OpenCode V2 插件:TUI/GUI 任务步骤清单与自动勾选。
 
