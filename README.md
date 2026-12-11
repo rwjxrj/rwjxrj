@@ -59,7 +59,7 @@
 
 | 项目 | 已合并 PR |
 | :-- | :-- |
-| [magpie-community/plugins](https://github.com/magpie-community/plugins) | 2([#1538](https://github.com/magpie-community/plugins/pull/1538)、[#2243](https://github.com/magpie-community/plugins/pull/2243)) |
+| [magpie-community/plugins](https://github.com/magpie-community/plugins) | 3([#1538](https://github.com/magpie-community/plugins/pull/1538)、[#2243](https://github.com/magpie-community/plugins/pull/2243)、[#2331](https://github.com/magpie-community/plugins/pull/2331)) |
 | [oil-oil/vibe-hub-skill](https://github.com/oil-oil/vibe-hub-skill) | 1([#3](https://github.com/oil-oil/vibe-hub-skill/pull/3)) |
 | [tickernelz/opencode-mem](https://github.com/tickernelz/opencode-mem) | 1([#515](https://github.com/tickernelz/opencode-mem/pull/515)) |
 <!-- CONTRIB:END -->
