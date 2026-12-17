@@ -78,7 +78,7 @@
 
 ---
 
-### 🐍 贡献动画(可选)
+### 🐍 贡献动画
 
 <!--
 1. Fork https://github.com/Platane/snk 里的 Action 配置
